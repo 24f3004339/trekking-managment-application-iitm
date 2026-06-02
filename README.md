@@ -1,4 +1,4 @@
-# Trekking Management Application
+# Trekking Management Application iitm
 
 A Flask-based web application developed for the Modern Application Development-I (MAD-I) course.
 

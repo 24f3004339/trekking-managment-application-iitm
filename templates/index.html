@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrekMate</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background-color:#f4f4f4;
+        }
+
+        header{
+            background-color:#099c15;
+            color:white;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px 50px;
+        }
+
+        .logo{
+            font-size:30px;
+            font-weight:bold;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+            font-size:18px;
+        }
+
+        nav a:hover{
+            color:#90ee90;
+        }
+
+        .hero{
+            height:80vh;
+            background:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b') center/cover;
+            display:flex;
+            align-items:center;
+        }
+
+        .hero-content{
+            margin-left:80px;
+            background:rgba(255,255,255,0.85);
+            padding:30px;
+            border-radius:12px;
+            max-width:550px;
+        }
+
+        .hero-content h1{
+            color:#0dce17;
+            font-size:50px;
+            margin-bottom:20px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+            line-height:1.6;
+            margin-bottom:25px;
+        }
+
+        .btn{
+            background:#0b5d3b;
+            color:white;
+            text-decoration:none;
+            padding:12px 25px;
+            border-radius:5px;
+            font-size:18px;
+        }
+
+        .btn:hover{
+            background:#08462d;
+        }
+
+        .features{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+            padding:50px;
+            background:white;
+        }
+
+        .card{
+            background:white;
+            border-radius:10px;
+            padding:25px;
+            text-align:center;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .card h3{
+            color:#0b5d3b;
+            margin-bottom:10px;
+        }
+
+        .card p{
+            color:#555;
+        }
+
+        .reviews{
+            padding:60px 40px;
+            background:#eef7f1;
+            text-align:center;
+        }
+
+        .reviews h2{
+            color:#0b5d3b;
+            font-size:36px;
+            margin-bottom:40px;
+        }
+
+        .review-container{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:25px;
+        }
+
+        .review-card{
+            background:white;
+            width:320px;
+            padding:25px;
+            border-radius:12px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .review-card p{
+            line-height:1.6;
+            margin-bottom:15px;
+            font-style:italic;
+        }
+
+        .review-card h4{
+            margin-bottom:10px;
+        }
+
+        footer{
+            background:#0b5d3b;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+        
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo"> TrekMate</div>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/login">Login</a>
+        <a href="/register">Register</a>
+        <a href="/treks">Treks</a>
+        <a href="/dashboard">Dashboard</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Explore, Trek, Conquer</h1>
+
+        <p>
+            Welcome to TrekMate, your complete trekking management platform.
+            Discover exciting adventures, manage bookings, and track your trekking journey with ease.
+        </p>
+
+        <a href="/register" class="btn">Get Started</a>
+    </div>
+</section>
+
+<section class="features">
+
+    <div class="card">
+        <h3>🏔 Discover Treks</h3>
+        <p>Explore exciting trekking destinations and adventures.</p>
+    </div>
+
+    <div class="card">
+        <h3>📝 Easy Bookings</h3>
+        <p>Book and manage trekking events in a few clicks.</p>
+    </div>
+
+    <div class="card">
+        <h3>👥 Participant Management</h3>
+        <p>Track participants and maintain trekking records efficiently.</p>
+    </div>
+
+    <div class="card">
+        <h3>✅ Trek Approvals</h3>
+        <p>Approve and monitor trekking activities with ease.</p>
+    </div>
+
+</section>
+
+<section class="reviews">
+
+    <h2>What Our Trekkers Say</h2>
+
+    <div class="review-container">
+
+        <div class="review-card">
+            <p>
+                "TrekMate made planning our Himalayan trek effortless.
+                The booking process was smooth and well organized."
+            </p>
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <strong>Rahul Sharma</strong>
+        </div>
+
+        <div class="review-card">
+            <p>
+                "An excellent platform for trekking enthusiasts.
+                Everything from registration to trek tracking works perfectly."
+            </p>
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <strong>Priya Singh</strong>
+        </div>
+
+        <div class="review-card">
+            <p>
+                "One of the best trekking management systems I have used.
+                Highly recommended for adventure lovers."
+            </p>
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <strong>Aman Verma</strong>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 TrekMate. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
